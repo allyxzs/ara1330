@@ -1,0 +1,179 @@
+{
+  "themes": [
+    "memory",
+    "identity",
+    "love",
+    "power"
+  ],
+  "size": 6,
+  "works": [
+    {
+      "title": "Hamlet",
+      "author": "William Shakespeare",
+      "year": 1603,
+      "genre": "drama",
+      "themes": [
+        "power",
+        "death",
+        "identity"
+      ],
+      "origin": "England",
+      "pages": 342,
+      "acclaim": 9.7
+    },
+    {
+      "title": "Don Quixote",
+      "author": "Miguel de Cervantes",
+      "year": 1605,
+      "genre": "novel",
+      "themes": [
+        "identity",
+        "adventure",
+        "illusion"
+      ],
+      "origin": "Spain",
+      "pages": 863,
+      "acclaim": 9.5
+    },
+    {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "year": 1813,
+      "genre": "novel",
+      "themes": [
+        "love",
+        "society",
+        "identity"
+      ],
+      "origin": "England",
+      "pages": 432,
+      "acclaim": 9.2
+    },
+    {
+      "title": "Leaves of Grass",
+      "author": "Walt Whitman",
+      "year": 1855,
+      "genre": "poetry",
+      "themes": [
+        "identity",
+        "nature",
+        "freedom"
+      ],
+      "origin": "United States",
+      "pages": 624,
+      "acclaim": 8.8
+    },
+    {
+      "title": "Dom Casmurro",
+      "author": "Machado de Assis",
+      "year": 1899,
+      "genre": "novel",
+      "themes": [
+        "love",
+        "memory",
+        "jealousy"
+      ],
+      "origin": "Brazil",
+      "pages": 256,
+      "acclaim": 9.4
+    },
+    {
+      "title": "The Metamorphosis",
+      "author": "Franz Kafka",
+      "year": 1915,
+      "genre": "novella",
+      "themes": [
+        "identity",
+        "alienation",
+        "family"
+      ],
+      "origin": "Bohemia",
+      "pages": 55,
+      "acclaim": 9.0
+    },
+    {
+      "title": "Mrs Dalloway",
+      "author": "Virginia Woolf",
+      "year": 1925,
+      "genre": "novel",
+      "themes": [
+        "memory",
+        "identity",
+        "time"
+      ],
+      "origin": "England",
+      "pages": 296,
+      "acclaim": 8.9
+    },
+    {
+      "title": "The Aleph",
+      "author": "Jorge Luis Borges",
+      "year": 1949,
+      "genre": "short_stories",
+      "themes": [
+        "time",
+        "memory",
+        "illusion"
+      ],
+      "origin": "Argentina",
+      "pages": 224,
+      "acclaim": 9.4
+    },
+    {
+      "title": "One Hundred Years of Solitude",
+      "author": "Gabriel García Márquez",
+      "year": 1967,
+      "genre": "novel",
+      "themes": [
+        "memory",
+        "family",
+        "power"
+      ],
+      "origin": "Colombia",
+      "pages": 417,
+      "acclaim": 9.6
+    },
+    {
+      "title": "The Hour of the Star",
+      "author": "Clarice Lispector",
+      "year": 1977,
+      "genre": "novella",
+      "themes": [
+        "identity",
+        "poverty",
+        "language"
+      ],
+      "origin": "Brazil",
+      "pages": 96,
+      "acclaim": 9.1
+    },
+    {
+      "title": "Beloved",
+      "author": "Toni Morrison",
+      "year": 1987,
+      "genre": "novel",
+      "themes": [
+        "memory",
+        "family",
+        "freedom"
+      ],
+      "origin": "United States",
+      "pages": 324,
+      "acclaim": 9.3
+    },
+    {
+      "title": "The Namesake",
+      "author": "Jhumpa Lahiri",
+      "year": 2003,
+      "genre": "novel",
+      "themes": [
+        "identity",
+        "family",
+        "migration"
+      ],
+      "origin": "India",
+      "pages": 291,
+      "acclaim": 8.7
+    }
+  ]
+}
